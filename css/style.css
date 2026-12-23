@@ -1,0 +1,228 @@
+/* FUENTE CON TODOS LOS ESTILOS */
+/* Regular 400 */
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('../fonts/SourceSansPro-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Regular 400 Italic */
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('../fonts/SourceSansPro-It.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Bold 700 */
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('../fonts/SourceSansPro-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Bold 700 Italic */
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('../fonts/SourceSansPro-BoldIt.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* ENCABEZADO Y FOOTER DE TODAS LAS PÁGINAS */
+body {
+    font-family: 'Source San Pro', sans-serif;
+    color:#000000;
+    margin: 0;
+    line-height: 1.6;
+}
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 25px;
+}
+header .logo {
+    display: inline-block;
+    font-size: 2.5rem;
+    color:#000000;
+    text-decoration: none;
+    line-height: 1;
+    margin-bottom: 15px;
+    letter-spacing: -1.5px;
+}
+header .logo:hover {
+    opacity: 0,5;
+}
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+header nav a {
+    color: #000000;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+header nav a:hover {
+    opacity: 0.5;
+}
+
+header nav a.active {
+    color: #DE2333;
+}
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 40px 0;
+    font-size: 0.9rem;
+}
+footer ul {
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+footer ul:first-of-type li::after {
+    content: "•";
+    margin: 0 10px;
+    color: #FFFFFF;
+}
+
+footer ul:first-of-type li:last-child::after {
+    content: "";
+    margin: 0;
+}
+
+footer ul:first-of-type a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+footer ul:first-of-type a:hover {
+    color: #DE2333;
+}
+footer ul:last-of-type {
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+footer ul:last-of-type a:hover {
+    opacity: 0.7;
+}
+
+/* Párrafos de copyright y autoría */
+footer p {
+    margin: 5px 0;
+    font-size: 0.85rem;
+}
+
+/* PÁG INCIO */
+.hero {
+    background-image: url('../img/bg-hero-home-m.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 80px 0;
+    text-align: center;
+}
+.hero h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        background-image: url('../img/bg-hero-home.jpg');
+        padding: 120px 0;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+}
+/* SECCIÓN: ¿QUÉ ES IA AL DÍA? */
+.intro {
+    padding: 60px 0 30px 0;
+}
+.intro h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 25px 0;
+}
+
+/* SECCIÓN: AL DÍA */
+.noticias {
+    padding: 30px 0 70px 0;            
+}
+.noticias h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 35px 0;
+}
+.noticias-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+.noticias article img {
+    width: 100%;
+    display: block;
+    margin-bottom: 12px;
+}
+.noticias article time {
+    display: block;
+    font-size: 0.85rem;
+    color: #555555;
+    margin-bottom: 6px;
+}
+.noticias article h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+}
+.noticias article h3 a {
+    color: #DE2333;
+    text-decoration: none;
+}
+.noticias article h3 a:hover {
+    color: #000000;
+}
+.noticias article p {
+    margin: 0 0 15px 0;
+    font-size: 0.95rem;
+}
+.noticias article .leer-mas a {
+    color: #DE2333;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+.noticias article .leer-mas a::before {
+    content: "> ";
+}
+.noticias article .leer-mas a:hover {
+    color: #000000;
+}
+@media (min-width: 768px) {
+    .noticias-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
